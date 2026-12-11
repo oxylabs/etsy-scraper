@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs’[ Etsy Scraper](https://oxy.yt/Vafh) is a data gathering solution allowing you to extract real-time information from an Etsy website effortlessly. This brief guide explains how an Etsy Scraper works and provides code examples to understand better how you can use it hassle-free.
+Oxylabs’ [Etsy Scraper](https://oxylabs.io/products/web-api/scrape/ecommerce/etsy?utm_source=github&utm_medium=referral&utm_content=etsy-scraper&groupid=877) is a dedicated endpoint for collecting public Etsy data, reached through [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=etsy-scraper&groupid=877). This brief guide explains how the Etsy Scraper works and provides code examples you can run.
 
 - [What does an Etsy scraper do?](#what-does-an-etsy-scraper-do)
 - [How it works](#how-it-works)
@@ -29,6 +29,8 @@ Etsy serves much of its content through JavaScript and blocks plain HTTP clients
 many pages, so a simple script stops working quickly. Oxylabs runs each request through a
 residential proxy, renders the page and retries on failure, so you get the page content instead of
 a block page. You send a URL for any shop, category and listing pages; the API returns the result.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=etsy-scraper&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=etsy-scraper&groupid=877) instead.
 
 ### How it works
 
